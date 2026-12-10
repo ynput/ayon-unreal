@@ -9,16 +9,18 @@ class ProductTypeItemModel(BaseSettingsModel):
     """Product type item for creator plugins."""
     _layout = "compact"
     product_type: str = SettingsField(
+        "",
         title="Product Type",
         description="Product type name"
     )
     label: str = SettingsField(
+        "",
         title="Label",
         description="Label to display in UI for the product type",
     )
 
 class BasicCreatorModel(BaseSettingsModel):
-    enabled: bool = SettingsField(title="Enabled")
+    enabled: bool = SettingsField(False, title="Enabled")
     default_variants: list[str] = SettingsField(
         default_factory=list,
         description="Default variants used for constructing a product name",
