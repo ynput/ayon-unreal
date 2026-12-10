@@ -9,10 +9,12 @@ class ProductTypeItemModel(BaseSettingsModel):
     """Product type item for creator plugins."""
     _layout = "compact"
     product_type: str = SettingsField(
+        "",
         title="Product Type",
         description="Product type name"
     )
     label: str = SettingsField(
+        "",
         title="Label",
         description="Label to display in UI for the product type",
     )
